@@ -1,0 +1,31 @@
+Category,Metric / Item,Value / Count,Details
+Summary,Session Start,2026-12-21 19:48:49,Capture start timestamp
+Summary,Session End,2026-12-21 19:48:54,Capture end timestamp
+Summary,Duration (seconds),5.03,Total elapsed time
+Summary,Total Packets,10,All packets processed
+Summary,TCP Packets,6,IPv4 protocol 6
+Summary,UDP Packets,4,IPv4 protocol 17
+Summary,Other IP Packets,0,"e.g., ICMP, IGMP"
+Summary,Malformed Packets,0,Failed header parsing
+Summary,Redacted Previews,0,Payloads masked for safety
+Summary,Total Bytes,684,Sum of raw packet sizes
+Summary,Unique Source IP Count,4,Distinct sender addresses
+Summary,Unique Destination IP Count,5,Distinct receiver addresses
+Protocol,TCP,6,Packet count by protocol
+Protocol,UDP,4,Packet count by protocol
+Source IP,192.168.1.15,6,Packets sent from this IP
+Source IP,93.184.216.34,2,Packets sent from this IP
+Source IP,8.8.8.8,1,Packets sent from this IP
+Source IP,192.168.1.50,1,Packets sent from this IP
+Destination IP,192.168.1.15,4,Packets sent to this IP
+Destination IP,93.184.216.34,3,Packets sent to this IP
+Destination IP,8.8.8.8,1,Packets sent to this IP
+Destination IP,129.6.15.28,1,Packets sent to this IP
+Destination IP,224.0.0.251,1,Packets sent to this IP
+Destination Port,80,3,Packets targeting this port
+Destination Port,52410,2,Packets targeting this port
+Destination Port,53,1,Packets targeting this port
+Destination Port,54321,1,Packets targeting this port
+Destination Port,52800,1,Packets targeting this port
+Destination Port,123,1,Packets targeting this port
+Destination Port,5353,1,Packets targeting this port

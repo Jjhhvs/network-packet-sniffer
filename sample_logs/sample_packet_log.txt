@@ -1,0 +1,140 @@
+========================================================================
+NETWORK PACKET SNIFFER - CAPTURED PACKET LOG
+========================================================================
+Session Started : 2026-12-21 19:31:55
+Capture Mode    : offline-sample
+Privacy Notice  : Educational & authorized monitoring only.
+                  Potential credentials/tokens are automatically redacted.
+========================================================================
+[Packet #1] 2026-12-21 19:31:55.050 | Raw Size: 40B
+  IP Header   : IPv4 192.168.1.15 -> 93.184.216.34 | Proto: TCP (6) | Len: 40B | TTL: 64
+  TCP Header  : TCP 52410 -> 80 (HTTP) | Flags: [SYN] | Seq: 100001 | Ack: 0 | Win: 64240 | Payload: 0B
+  Payload (0B):
+    (no payload bytes)
+------------------------------------------------------------------------
+[Packet #2] 2026-12-21 19:31:55.052 | Raw Size: 40B
+  IP Header   : IPv4 93.184.216.34 -> 192.168.1.15 | Proto: TCP (6) | Len: 40B | TTL: 56
+  TCP Header  : TCP 80 -> 52410 (HTTP) | Flags: [ACK, SYN] | Seq: 200001 | Ack: 100002 | Win: 64240 | Payload: 0B
+  Payload (0B):
+    (no payload bytes)
+------------------------------------------------------------------------
+[Packet #3] 2026-12-21 19:31:55.053 | Raw Size: 40B
+  IP Header   : IPv4 192.168.1.15 -> 93.184.216.34 | Proto: TCP (6) | Len: 40B | TTL: 64
+  TCP Header  : TCP 52410 -> 80 (HTTP) | Flags: [ACK] | Seq: 100002 | Ack: 200002 | Win: 64240 | Payload: 0B
+  Payload (0B):
+    (no payload bytes)
+------------------------------------------------------------------------
+[Packet #4] 2026-12-21 19:31:55.053 | Raw Size: 119B
+  IP Header   : IPv4 192.168.1.15 -> 93.184.216.34 | Proto: TCP (6) | Len: 119B | TTL: 64
+  TCP Header  : TCP 52410 -> 80 (HTTP) | Flags: [ACK, PSH] | Seq: 100002 | Ack: 200002 | Win: 64240 | Payload: 79B
+  Payload (79B):
+  0000  47 45 54 20 2F 69 6E 64 65 78 2E 68 74 6D 6C 20  |GET /index.html |
+  0010  48 54 54 50 2F 31 2E 31 0D 0A 48 6F 73 74 3A 20  |HTTP/1.1..Host: |
+  0020  65 78 61 6D 70 6C 65 2E 63 6F 6D 0D 0A 55 73 65  |example.com..Use|
+  0030  72 2D 41 67 65 6E 74 3A 20 45 64 75 53 6E 69 66  |r-Agent: EduSnif|
+  ... (15 additional bytes omitted)
+------------------------------------------------------------------------
+[Packet #5] 2026-12-21 19:31:55.054 | Raw Size: 108B
+  IP Header   : IPv4 93.184.216.34 -> 192.168.1.15 | Proto: TCP (6) | Len: 108B | TTL: 56
+  TCP Header  : TCP 80 -> 52410 (HTTP) | Flags: [ACK, PSH] | Seq: 200002 | Ack: 100081 | Win: 64240 | Payload: 68B
+  Payload (68B):
+  0000  48 54 54 50 2F 31 2E 31 20 32 30 30 20 4F 4B 0D  |HTTP/1.1 200 OK.|
+  0010  0A 43 6F 6E 74 65 6E 74 2D 54 79 70 65 3A 20 74  |.Content-Type: t|
+  0020  65 78 74 2F 70 6C 61 69 6E 0D 0A 0D 0A 57 65 6C  |ext/plain....Wel|
+  0030  63 6F 6D 65 20 74 6F 20 65 78 61 6D 70 6C 65 2E  |come to example.|
+  ... (4 additional bytes omitted)
+------------------------------------------------------------------------
+[Packet #6] 2026-12-21 19:31:55.056 | Raw Size: 57B
+  IP Header   : IPv4 192.168.1.15 -> 8.8.8.8 | Proto: UDP (17) | Len: 57B | TTL: 64
+  UDP Header  : UDP 54321 -> 53 (DNS) | Len: 37B | Payload: 29B | Checksum: 0x6FDD
+  Payload (29B):
+  0000  1A 2B 01 00 00 01 00 00 00 00 00 00 07 65 78 61  |.+...........exa|
+  0010  6D 70 6C 65 03 63 6F 6D 00 00 01 00 01           |mple.com.....|
+------------------------------------------------------------------------
+[Packet #7] 2026-12-21 19:31:55.056 | Raw Size: 73B
+  IP Header   : IPv4 8.8.8.8 -> 192.168.1.15 | Proto: UDP (17) | Len: 73B | TTL: 118
+  UDP Header  : UDP 53 -> 54321 (DNS) | Len: 53B | Payload: 45B | Checksum: 0xD544
+  Payload (45B):
+  0000  1A 2B 81 80 00 01 00 01 00 00 00 00 07 65 78 61  |.+...........exa|
+  0010  6D 70 6C 65 03 63 6F 6D 00 00 01 00 01 C0 0C 00  |mple.com........|
+  0020  01 00 01 00 00 01 2C 00 04 5D B8 D8 22           |......,..].."|
+------------------------------------------------------------------------
+[Packet #8] 2026-12-21 19:31:55.058 | Raw Size: 72B
+  IP Header   : IPv4 192.168.1.50 -> 192.168.1.15 | Proto: TCP (6) | Len: 72B | TTL: 64
+  TCP Header  : TCP 22 -> 52800 (SSH) | Flags: [ACK, PSH] | Seq: 40010 | Ack: 50001 | Win: 64240 | Payload: 32B
+  Payload (32B):
+  0000  53 53 48 2D 32 2E 30 2D 4F 70 65 6E 53 53 48 5F  |SSH-2.0-OpenSSH_|
+  0010  39 2E 36 70 31 20 44 65 62 69 61 6E 2D 33 0D 0A  |9.6p1 Debian-3..|
+------------------------------------------------------------------------
+[Packet #9] 2026-12-21 19:31:55.058 | Raw Size: 76B
+  IP Header   : IPv4 192.168.1.15 -> 129.6.15.28 | Proto: UDP (17) | Len: 76B | TTL: 64
+  UDP Header  : UDP 123 -> 123 (NTP) | Len: 56B | Payload: 48B | Checksum: 0x91AE
+  Payload (48B):
+  0000  1B 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|
+  0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|
+  0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|
+------------------------------------------------------------------------
+[Packet #10] 2026-12-21 19:31:55.059 | Raw Size: 59B
+  IP Header   : IPv4 192.168.1.15 -> 224.0.0.251 | Proto: UDP (17) | Len: 59B | TTL: 255
+  UDP Header  : UDP 5353 -> 5353 (mDNS) | Len: 39B | Payload: 31B | Checksum: 0x1329
+  Payload (31B):
+  0000  00 01 01 00 00 01 00 00 00 00 00 00 05 6C 6F 63  |.............loc|
+  0010  61 6C 07 73 65 72 76 69 63 65 00 00 01 00 01     |al.service.....|
+------------------------------------------------------------------------
+[Packet #11] 2026-12-21 19:31:55.060 | Raw Size: 40B
+  IP Header   : IPv4 192.168.1.15 -> 8.8.8.8 | Proto: ICMP (1) | Len: 40B | TTL: 64
+  Transport   : ICMP (non-TCP/UDP, Payload: 20B)
+  Payload (20B):
+  0000  08 00 E1 10 00 2A 00 01 65 64 75 2D 70 69 6E 67  |.....*..edu-ping|
+  0010  2D 30 30 31                                      |-001|
+------------------------------------------------------------------------
+[Packet #12] 2026-12-21 19:31:55.061 | Raw Size: 114B
+  IP Header   : IPv4 192.168.1.15 -> 93.184.216.34 | Proto: TCP (6) | Len: 114B | TTL: 64
+  TCP Header  : TCP 52412 -> 8080 (HTTP-ALT) | Flags: [ACK, PSH] | Seq: 70001 | Ack: 80001 | Win: 64240 | Payload: 74B
+  Payload (74B):
+  0000  47 45 54 20 2F 73 74 61 74 75 73 20 48 54 54 50  |GET /status HTTP|
+  0010  2F 31 2E 31 0D 0A 41 75 74 68 6F 72 69 7A 61 74  |/1.1..Authorizat|
+  0020  69 6F 6E 3A 20 5B 52 45 44 41 43 54 45 44 5D 0D  |ion: [REDACTED].|
+  0030  0A 0D 0A                                         |...|
+  [Note: Potential sensitive data was redacted for safety.]
+------------------------------------------------------------------------
+[Packet #13] 2026-12-21 19:31:55.062 | Raw Size: 40B
+  IP Header   : IPv4 192.168.1.15 -> 93.184.216.34 | Proto: TCP (6) | Len: 40B | TTL: 64
+  TCP Header  : TCP 52410 -> 80 (HTTP) | Flags: [ACK, FIN] | Seq: 100100 | Ack: 200080 | Win: 64240 | Payload: 0B
+  Payload (0B):
+    (no payload bytes)
+------------------------------------------------------------------------
+
+==============================================================
+                TRAFFIC STATISTICS SUMMARY
+==============================================================
+  Session Start       : 2026-12-21 19:31:55
+  Session End         : 2026-12-21 19:31:55
+  Duration            : 0.02 s
+--------------------------------------------------------------
+  Total Packets       : 13
+  TCP Packets         : 8
+  UDP Packets         : 4
+  Other IP Packets    : 1
+  Malformed Packets   : 0
+  Redacted Previews   : 1
+  Total Bytes Captured: 878 B
+--------------------------------------------------------------
+  Unique Source IPs (4):
+    - 192.168.1.15       (9 packet(s))
+    - 93.184.216.34      (2 packet(s))
+    - 8.8.8.8            (1 packet(s))
+    - 192.168.1.50       (1 packet(s))
+  Unique Destination IPs (5):
+    - 93.184.216.34      (5 packet(s))
+    - 192.168.1.15       (4 packet(s))
+    - 8.8.8.8            (2 packet(s))
+    - 129.6.15.28        (1 packet(s))
+    - 224.0.0.251        (1 packet(s))
+  Top Destination Ports:
+    - Port 80            (4 packet(s))
+    - Port 52410         (2 packet(s))
+    - Port 53            (1 packet(s))
+    - Port 54321         (1 packet(s))
+    - Port 52800         (1 packet(s))
+==============================================================
